@@ -349,3 +349,5 @@ Your system has **Application Control Policies** (AppLocker/SmartScreen) that bl
 | **Package Index** | [PyPI](https://pypi.org/) |
 | **Python Releases (Windows)** | [python.org/downloads/windows](https://www.python.org/downloads/windows/) |
 | **SmartScreen / AppLocker** | [Microsoft Support](https://support.microsoft.com/en-us/windows/smart-app-control-has-blocked-part-of-this-app-0729fff1-48bf-4b25-aa97-632fe55ccca2) |
+| **Extremely fast Python package and project manager** | [uv](https://docs.astral.sh/uv/) |
+| **Git uv** | [git uv](https://github.com/astral-sh/uv/) |
