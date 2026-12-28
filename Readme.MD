@@ -163,6 +163,10 @@ py -3.14         # → Python 3.14  (explicit override)
 | **Windows (target 3.11)** | `py -3.11 -m venv myenv` |
 | **Windows (full path)** | `& "C:\Python\Python-3.x.x\python.exe" -m venv myenv` |
 | **Linux/macOS** | `python3 -m venv myenv` |
+| **uv** | `uv venv --python 3.11.0` |
+
+https://docs.astral.sh/uv/#python-versions
+
 
 ### B. Activate the Environment
 
