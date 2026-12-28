@@ -2,6 +2,17 @@
 
 Current scripts are related to security activities, such as web scraping, sniffing, socket connections, fuzzers, and similar tasks.
 
+## UV Environment Managment
+
+https://docs.astral.sh/uv/#python-versions
+
+| Platform | Command |
+|----------|---------|
+| **uv install** | `powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"` |
+| **uv create virtual enviroment** | `uv venv --python 3.15.0` |
+| **install package (e.g. apkid)** | `uv pip install apkid` |
+
+
 ## Platform Compatibility
 
 | Platform | Script Types |
@@ -163,9 +174,6 @@ py -3.14         # → Python 3.14  (explicit override)
 | **Windows (target 3.11)** | `py -3.11 -m venv myenv` |
 | **Windows (full path)** | `& "C:\Python\Python-3.x.x\python.exe" -m venv myenv` |
 | **Linux/macOS** | `python3 -m venv myenv` |
-| **uv** | `uv venv --python 3.11.0` |
-
-https://docs.astral.sh/uv/#python-versions
 
 
 ### B. Activate the Environment
@@ -188,6 +196,9 @@ https://docs.astral.sh/uv/#python-versions
 | **Deactivate** | `deactivate` |
 | **Delete (Windows)** | `rmdir /s /q myenv` |
 | **Delete (Linux/macOS)** | `rm -rf myenv` |
+
+
+
 
 ----------
 
