@@ -8,7 +8,7 @@ https://docs.astral.sh/uv/#python-versions
 
 | Platform | Command |
 |----------|---------|
-| **uv install** | `powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"` |
+| **uv install** |  `powershell -ExecutionPolicy Bypass -c "irm https://astral.sh/uv/install.ps1 \| iex"` |
 | **uv create virtual enviroment** | `uv venv --python 3.15.0` |
 | **install package (e.g. apkid)** | `uv pip install apkid` |
 | **Help** | `apkid --help`|
